@@ -1,6 +1,6 @@
 <div align="center">
 
-# 안동선 · Dongsun Ahn
+# 안동선 · Dongsun An
 
 **AI Agent · Backend · Frontend**
 
