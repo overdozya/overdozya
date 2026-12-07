@@ -1,14 +1,4 @@
-<div align="center">
 
-# 안동선 · Dongsun An
-
-**AI Agent · Backend · Frontend**
-
-믿고 쓸 수 있고, 재무적 가치로 이어지는 AI 에이전트를 만듭니다.
-
-<a href="mailto:johnsa2188@gmail.com"><img src="https://img.shields.io/badge/Email-johnsa2188@gmail.com-2f5bea?style=flat-square&logo=gmail&logoColor=white" /></a>
-
-</div>
 
 <br/>
 
