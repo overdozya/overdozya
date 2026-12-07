@@ -23,7 +23,7 @@
 
 ## Projects
 
-### 🛡️ [PrivacyAsk](https://github.com/overdozya/privacy-ask) <sub>2026.10 – 2026.12</sub>
+### [PrivacyAsk](https://github.com/overdozya/privacy-ask) <sub>2026.10 – 2026.12</sub>
 개인정보 처리 문의에 법령 근거로 답하고, 고위험 건은 법무 검토로 넘기는 AI 에이전트 — SKT 현업 과제  
 `Java 21` `Spring Boot` `MySQL` `React` `TypeScript`
 
@@ -32,26 +32,26 @@
 - LLM 출력 스키마 검증, 인용은 근거 ID로만
 - 임베딩 모델 서버 내장(ONNX) — 임베딩 46ms · 검색 7ms
 
-### 🎓 Skaly <sub>2026.09 – 2026.11</sub>
+### Skaly <sub>2026.09 – 2026.11</sub>
 강의 음성과 교재를 함께 참고해 답하는 로컬 LLM 학습 도우미  
 `LangGraph` `Qwen3.5 9B` `vLLM` `whisper.cpp` `React` `PostgreSQL`
 
 - 노트북 1대(M5 · 16GB)에서 동시 30명 질문 응답 **8/30 → 30/30**
 - 강의 전사 기반 실시간 마인드맵
 
-### 🚗 [차근](https://github.com/overdozya/Chageun) <sub>2026.10</sub>
+### [차근](https://github.com/overdozya/Chageun) <sub>2026.10</sub>
 차량 설명서와 도로교통법을 근거로 답하는 운전자용 음성 안내 서비스  
 `Vue 3` `FastAPI` `MariaDB` `Docker`
 
 - 차량용 와이드 · 모바일 화면, 음성 대화 UI, 답변마다 출처 표시
 
-### 🔋 [ESS 배터리 수명 예측](https://github.com/overdozya/ess-battery-project) <sub>2026.10</sub>
+### [ESS 배터리 수명 예측](https://github.com/overdozya/ess-battery-project) <sub>2026.10</sub>
 초기 100사이클 데이터로 배터리 수명을 예측하는 회귀 모델  
 `Python` `pandas` `scikit-learn`
 
 - 그룹 교차검증으로 누수 차단 — 홀드아웃 MAPE **7.79%**
 
-### ⚽ [엪모북](https://github.com/overdozya/fimobook) <sub>2025.08 – 2025.12</sub>
+### [엪모북](https://github.com/overdozya/fimobook) <sub>2025.08 – 2025.12</sub>
 모바일 축구 게임 정보 · 커뮤니티 Android 앱  
 `React Native` `TypeScript` `Spring Boot` `MariaDB` `AWS`
 
