@@ -12,7 +12,7 @@
 ## Projects
 
 ### [PrivacyAsk](https://github.com/overdozya/privacy-ask) <sub>2026.10 – 2026.12</sub>
-개인정보 처리 문의에 법령 근거로 답하고, 고위험 건은 법무 검토로 넘기는 AI 에이전트 — SKT 현업 과제  
+개인정보 처리 문의에 법령 근거로 답하고, 고위험 건은 법무 검토로 넘기는 AI 에이전트 
 `Java 21` `Spring Boot` `MySQL` `React` `TypeScript`
 
 
